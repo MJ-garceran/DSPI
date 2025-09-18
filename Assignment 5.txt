@@ -1,0 +1,58 @@
+Assignment 5
+
+IP through ifconfig.me 2001:4860:7:141f::f2
+
+IP through config:   
+   Connection-specific DNS Suffix  . : wireless.leidenuniv.nl
+   Link-local IPv6 Address . . . . . : fe80::218a:4ee1:939e:22e%20
+   IPv4 Address. . . . . . . . . . . : 145.118.229.22
+  
+   
+Default Gateway . . . . . . . . . : 145.118.228.1
+
+
+
+VPN ON
+
+IP through ifconfig.me 145.118.229.22
+
+IP through config:
+
+   Connection-specific DNS Suffix  . : wireless.leidenuniv.nl
+   Link-local IPv6 Address . . . . . : fe80::218a:4ee1:939e:22e%20
+   IPv4 Address. . . . . . . . . . . : 145.118.229.22
+   
+Default Gateway . . . . . . . . . : 145.118.228.1
+
+4.2 
+Since I am connected to eduroam, and IP addresses are assigned directly to network interfaces, the 'IP through config' is the same as it will still show the router-assigned address. ifconfig.me shows the public IP as seen by websites, which is the VPN server’s IP when you’re connected, making the 'IP through config" before and after turning on the VPN different.
+
+4.3
+public
+
+4.4
+
+                      "ip": "145.118.229.22",
+                      "city": "Leiden",
+                      "region": "South Holland",
+                      "country": "NL",
+                      "loc": "52.1583,4.4931",
+                      "org": "AS1103 SURF B.V.",
+                      "postal": "2311",
+                      "timezone": "Europe/Amster...
+4.5 
+
+Tracing route to google.nl [142.250.179.195]
+over a maximum of 30 hops:
+
+  1    12 ms     4 ms     4 ms  145.118.228.1
+
+The path starts at my ISP network and ends at the website’s server. (145.118.228.1) is the local gateway on my ISP’s network which handles my traffic first, and (142.250.179.195) is Google’s server which is the destination of the request
+
+4.6
+Amsterdam, North Holland, Netherlands
+
+
+
+
+

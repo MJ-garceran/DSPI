@@ -1,0 +1,8 @@
+Assignment 4
+
+* How many active drivers are currently running on your system?
+Answer: The numbers should be in the neighborhood of q 190 ± 150
+
+* Where are your wifi and network drivers located and what is the name of the drivers?
+
+* Network

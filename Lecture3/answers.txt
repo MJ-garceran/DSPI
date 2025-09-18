@@ -1,0 +1,101 @@
+CPU
+
+Name: AMD Ryzen AI 7 PRO 360 w/ Radeon 880M
+Base speed: 2.00 GHz
+Sockets: 1
+Cores: 8
+Logical processors: 16
+Virtualization: enabled 
+L1 cache: 640 KB
+L2 cache: 8.0 MB
+L3 cache: 16.0 MB
+
+Memory
+
+64 GB
+Speed: 7500 MT/s
+Slots used: 4/4
+Form factor: other
+Hardware reserved: 872 MB
+
+Disk 0 (C:)
+Name: Micron MTFDKBA1T0TGD-2BK15ABLT
+Capacity: 954 GB
+Formatted: 954 GB
+System disk: yes
+Page file: yes
+Type: SSD (NVMe)
+
+NPU
+
+Name: NPU Compute Accelerator Device
+
+GPU
+
+Name: AMD Radeon(TM) Graphics
+Driver version: 3
+Driver date: 2
+DirectX version: 1
+Physical location: p
+Hardware reserved memory: 2
+
+
+---------
+
+
+Q1. 
+Model: AMD Ryzen AI 7 PRO 360 w/ Radeon 880M
+Base speed: 2.00 GHz
+Sockets: 1
+Cores: 8
+Logical processors: 16
+Base Speed: 2.00 GHz (Task Manager shows ~2000 MHz base)
+
+
+Q2. 
+Type: LPDDR5x 
+Manufacturer: Hynix
+Model (PartNumber): H58G78BK7BX114
+Speed: 7500 MT/s
+Capacity per chip: 17179869184 bytes (around 16GB)
+Total Capacity: 4 × 16 GB = 64 GB
+
+Q3. 
+GPU
+Integrated GPU: AMD Radeon(TM) Graphics
+VRAM: dynamically allocated, up to 8 GB shared system memory
+
+
+Q4. 
+BIOS n Firmware
+Manufacturer: Lenovo
+Version: R2NET35W (1.09)
+Release Date: October 21, 2024
+Firmware Type: UEFI
+
+since:
+
+BiosCaption      : R2NET35W (1.09)
+BiosReleaseDate  : 21/10/2024
+BiosManufacturer : LENOVO
+BiosFirmwareType : Uefi
+
+
+Q5. 
+Boot Order stuff
+Boot order from BIOS:
+1. Windows Boot Manager (Internal SSD)
+2. USB HDD and USB Stick
+3. PXE Network Boot
+supports booting from USB 
+
+Q6.  
+Current Resolution: 2880 × 1800   
+Changing Orientation to Portrait: the screen rotates sideways, easier to read 
+Changing Resolution to 800 × 600: the display becomes blurry and the icons and text are larger
+
+
+
+
+
+

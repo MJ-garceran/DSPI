@@ -1,0 +1,21 @@
+77 6F 72 6C 64
+
+1. How many disks do you have on your machine?
+
+1
+
+2. For each disk, determine what the disk model is, its capacity is (in GB), and what the read and
+write speed is (in MB)? You might want to search the model on the internet to find the read and
+write speed.
+
+953.85 GB, Micron MTFDKBA1T0TGD-2BK15ABLT
+Sequential Read: ~3300 MB/s
+Sequential Write: ~2700 MB/s
+
+
+3. How many partitions does your disk or disks have, and what is their capacity? What is the function of each partition (e.g. contains your OS, contains only data, is a backup partition)?
+
+partition 1-> has 260MB capacity ->contains boot files for the OS
+partition 4-> has 1.95GB capacity ->contains recovery tools and is used for BitLocker
+partition 2-> has 16MB capacity ->reserved for system use
+partition 3-> has 950GB capacity ->contains Windows and user data
